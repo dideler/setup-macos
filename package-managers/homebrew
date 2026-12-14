@@ -123,6 +123,7 @@ brew bundle --force --verbose --no-lock --file=- <<-BUNDLE
   brew 'qman'                         # Modern man page viewer
   brew 'qpdf'                         # Tools for and transforming and inspecting PDF files
   brew 'rar'                          # Archive manager for data compression and backups
+  brew 'rclone'                       # Rsync for cloud storage (rclone config; rclone lsf dropbox:; rclone ncdu dropbox:)
   brew 'readline'                     # Library for command-line editing
   brew 'redis'                        # Persistent key-value database, with built-in net interface
   brew 'rename'                       # Perl-powered file rename script with many helpful built-ins
